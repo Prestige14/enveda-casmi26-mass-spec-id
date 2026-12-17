@@ -1,0 +1,46 @@
+# Python / IDE / OS
+.venv/
+.venv_gpu/
+v/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Competition data, checkpoints, and large binary/tabular artifacts
+data/
+models/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.npy
+*.npz
+*.whl
+*.zip
+*.tar
+*.tar.gz
+
+# Packed submission / platform notebooks & local private notes
+kaggle_submission/
+notebooks/
+colab_training/
+kaggle_training/
+PANDUAN_SUBMIT.md
+scripts/build_notebooks.py
+scripts/build_colab_pro_notebook.py
+scripts/build_kaggle_train_notebook.py
+scripts/local_manual_score.py
+tests/test_pipeline_and_notebooks.py
+
+# Large raw per-molecule score dumps & third-party reference code
+reports/*_raw_scores.json
+reports/*_with_*.json
+reports/v17_fiora_xl_scores.json
+reports/dreams_hf_model_ref.py
+reports/local_manual_scoring_results.json
+reports/*.pt

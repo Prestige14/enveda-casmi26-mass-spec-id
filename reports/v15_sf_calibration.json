@@ -1,0 +1,433 @@
+{
+  "n_queries": 120,
+  "baseline_mrr": {
+    "ALL": 0.7078880494505494,
+    "natural": 0.8306666666666667,
+    "eval190": 0.6787878787878787,
+    "multims": 0.5679252054252054
+  },
+  "best_sf_keep1": {
+    "mode": "KEEP1",
+    "dz_thr": null,
+    "alpha_z": 0.75,
+    "k_off": 3.0,
+    "wf": 0.65,
+    "fpv9_deb": 0.3,
+    "mrr": {
+      "ALL": 0.7261121031746032,
+      "natural": 0.8323333333333334,
+      "eval190": 0.6991919191919193,
+      "multims": 0.606579794079794
+    },
+    "delta_all": 0.01822405372405378,
+    "min_split_delta": 0.0016666666666667052,
+    "swaps": 0,
+    "wins": 0,
+    "losses": 0,
+    "prec": 1.0,
+    "cross_fm": 0
+  },
+  "best_sf_unlock_100": {
+    "mode": "UNLOCK",
+    "dz_thr": 0.55,
+    "alpha_z": 0.75,
+    "k_off": 3.0,
+    "wf": 0.65,
+    "fpv9_deb": 0.3,
+    "mrr": {
+      "ALL": 0.758750992063492,
+      "natural": 0.8656666666666666,
+      "eval190": 0.6991919191919193,
+      "multims": 0.6673906048906049
+    },
+    "delta_all": 0.05086294261294255,
+    "min_split_delta": 0.020404040404040535,
+    "swaps": 13,
+    "wins": 7,
+    "losses": 0,
+    "prec": 1.0,
+    "cross_fm": 0
+  },
+  "top_keep1": [
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.7261121031746032,
+        "natural": 0.8323333333333334,
+        "eval190": 0.6991919191919193,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.01822405372405378,
+      "min_split_delta": 0.0016666666666667052,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7258343253968254,
+        "natural": 0.8316666666666667,
+        "eval190": 0.6991919191919193,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.017946275946275958,
+      "min_split_delta": 0.0010000000000000009,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 1.0,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7240287698412698,
+        "natural": 0.8323333333333334,
+        "eval190": 0.6916161616161617,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.016140720390720453,
+      "min_split_delta": 0.0016666666666667052,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 1.0,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.7240287698412698,
+        "natural": 0.8323333333333334,
+        "eval190": 0.6916161616161617,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.016140720390720453,
+      "min_split_delta": 0.0016666666666667052,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.723750992063492,
+        "natural": 0.8323333333333334,
+        "eval190": 0.6906060606060606,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.015862942612942632,
+      "min_split_delta": 0.0016666666666667052,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.723750992063492,
+        "natural": 0.8323333333333334,
+        "eval190": 0.6906060606060606,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.015862942612942632,
+      "min_split_delta": 0.0016666666666667052,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 0.75,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.723750992063492,
+        "natural": 0.8316666666666667,
+        "eval190": 0.6916161616161617,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.015862942612942632,
+      "min_split_delta": 0.0010000000000000009,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "KEEP1",
+      "dz_thr": null,
+      "alpha_z": 0.75,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.723750992063492,
+        "natural": 0.8316666666666667,
+        "eval190": 0.6916161616161617,
+        "multims": 0.606579794079794
+      },
+      "delta_all": 0.015862942612942632,
+      "min_split_delta": 0.0010000000000000009,
+      "swaps": 0,
+      "wins": 0,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    }
+  ],
+  "top_unlock_100": [
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.55,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.758750992063492,
+        "natural": 0.8656666666666666,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.05086294261294255,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 13,
+      "wins": 7,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.55,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7584732142857142,
+        "natural": 0.865,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.05058516483516484,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 13,
+      "wins": 7,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.65,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.7545843253968253,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.0466962759462759,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.8,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.7545843253968253,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.0466962759462759,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.65,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7543065476190475,
+        "natural": 0.855,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04641849816849808,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.8,
+      "alpha_z": 0.75,
+      "k_off": 3.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7543065476190475,
+        "natural": 0.855,
+        "eval190": 0.6991919191919193,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04641849816849808,
+      "min_split_delta": 0.020404040404040535,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.55,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7522232142857141,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6906060606060606,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04433516483516475,
+      "min_split_delta": 0.011818181818181839,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.65,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7522232142857141,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6906060606060606,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04433516483516475,
+      "min_split_delta": 0.011818181818181839,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.8,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.0,
+      "mrr": {
+        "ALL": 0.7522232142857141,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6906060606060606,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04433516483516475,
+      "min_split_delta": 0.011818181818181839,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    },
+    {
+      "mode": "UNLOCK",
+      "dz_thr": 0.55,
+      "alpha_z": 1.0,
+      "k_off": 5.0,
+      "wf": 0.65,
+      "fpv9_deb": 0.3,
+      "mrr": {
+        "ALL": 0.7522232142857141,
+        "natural": 0.8556666666666666,
+        "eval190": 0.6906060606060606,
+        "multims": 0.6673906048906049
+      },
+      "delta_all": 0.04433516483516475,
+      "min_split_delta": 0.011818181818181839,
+      "swaps": 12,
+      "wins": 6,
+      "losses": 0,
+      "prec": 1.0,
+      "cross_fm": 0
+    }
+  ]
+}
